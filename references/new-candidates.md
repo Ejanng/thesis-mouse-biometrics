@@ -7,6 +7,304 @@
 
 ---
 
+## [2026-11-30 07:19:04] — Literature Check Run
+
+**Search Queries:**
+- `"mouse dynamics" "authentication"`
+- `"curvature" "mouse trajectory"`
+
+**Run Statistics:**
+- Total Raw Results Fetched: `39`
+- Unique Candidates Across Sources: `36`
+- Genuinely New (Unlogged) Candidates: `36`
+- Already in Annotated Bibliography (Filtered): `0`
+
+### New Candidate Papers for Review
+
+#### 1. Temporal Image Representations for Mouse Dynamics Authentication
+- **Source(s)**: arXiv, OpenAlex
+- **Publication Date / Year**: 2026-11-18
+- **Venue**: *arXiv Preprint*
+- **Authors**: Junyi Li, Charles Devlen, Daqing Hou
+- **DOI / Link**: [https://doi.org/10.48550/arxiv.2611.23859](https://doi.org/10.48550/arxiv.2611.23859)
+- **Abstract / Summary**: Mouse dynamics authentication has traditionally relied on handcrafted features or time-series representations that capture both spatial and temporal characteristics of mouse movements. More recent approaches have modeled mouse data as images, enabling the use of powerful pretrained computer vision models. However, prior work primarily focuses on spatial-o...
+
+#### 2. BEACON: A Multimodal Dataset for Learning Behavioral Fingerprints from Gameplay Data
+- **Source(s)**: arXiv
+- **Publication Date / Year**: 2026-05-11
+- **Venue**: *arXiv Preprint*
+- **Authors**: Ishpuneet Singh, Gursmeep Kaur, Uday Pratap Singh Atwal, Guramrit Singh et al.
+- **Link**: [http://arxiv.org/abs/2605.10867v2](http://arxiv.org/abs/2605.10867v2)
+- **Abstract / Summary**: Continuous authentication in high-stakes digital environments requires datasets with fine-grained behavioral signals under realistic cognitive and motor demands. But current benchmarks are often limited by small scale, unimodal sensing or lack of synchronised environmental context. To address this gap, this paper introduces BEACON (Behavioral Engine for A...
+
+#### 3. Optimizing Mouse Dynamics for User Authentication by Machine Learning: Addressing Data Sufficiency, Accuracy-Practicality Trade-off, and Model Performance Challenges
+- **Source(s)**: arXiv
+- **Publication Date / Year**: 2025-04-30
+- **Venue**: *arXiv Preprint*
+- **Authors**: Yi Wang, Chengyv Wu, Yang Liao, Maowei You
+- **Link**: [http://arxiv.org/abs/2504.21415v2](http://arxiv.org/abs/2504.21415v2)
+- **Abstract / Summary**: User authentication is essential to ensure secure access to computer systems, yet traditional methods face limitations in usability, cost, and security. Mouse dynamics authentication, based on the analysis of users' natural interaction behaviors with mouse devices, offers a cost-effective, non-intrusive, and adaptable solution. However, challenges remain ...
+
+#### 4. From Clicks to Security: Investigating Continuous Authentication via Mouse Dynamics
+- **Source(s)**: arXiv
+- **Publication Date / Year**: 2024-03-06
+- **Venue**: *arXiv Preprint*
+- **Authors**: Rushit Dave, Marcho Handoko, Ali Rashid, Cole Schoenbauer
+- **Link**: [http://arxiv.org/abs/2403.03828v1](http://arxiv.org/abs/2403.03828v1)
+- **Abstract / Summary**: In the realm of computer security, the importance of efficient and reliable user authentication methods has become increasingly critical. This paper examines the potential of mouse movement dynamics as a consistent metric for continuous authentication. By analyzing user mouse movement patterns in two contrasting gaming scenarios, "Team Fortress" and Poly ...
+
+#### 5. Continuous Authentication Using Mouse Clickstream Data Analysis
+- **Source(s)**: arXiv
+- **Publication Date / Year**: 2023-11-23
+- **Venue**: *arXiv Preprint*
+- **Authors**: Sultan Almalki, Prosenjit Chatterjee, Kaushik Roy
+- **Link**: [http://arxiv.org/abs/2312.00802v1](http://arxiv.org/abs/2312.00802v1)
+- **Abstract / Summary**: Biometrics is used to authenticate an individual based on physiological or behavioral traits. Mouse dynamics is an example of a behavioral biometric that can be used to perform continuous authentication as protection against security breaches. Recent research on mouse dynamics has shown promising results in identifying users; however, it has not yet reach...
+
+#### 6. Mouse Dynamics Behavioral Biometrics: A Survey
+- **Source(s)**: arXiv
+- **Publication Date / Year**: 2022-08-18
+- **Venue**: *arXiv Preprint*
+- **Authors**: Simon Khan, Charles Devlen, Michael Manno, Daqing Hou
+- **DOI / Link**: [https://doi.org/10.1145/3640311](https://doi.org/10.1145/3640311)
+- **Abstract / Summary**: Utilization of the Internet in our everyday lives has made us vulnerable in terms of privacy and security of our data and systems. Therefore, there is a pressing need to protect our data and systems by improving authentication mechanisms, which are expected to be low cost, unobtrusive, and ideally ubiquitous in nature. Behavioral biometric modalities such...
+
+#### 7. Machine and Deep Learning Applications to Mouse Dynamics for Continuous User Authentication
+- **Source(s)**: arXiv
+- **Publication Date / Year**: 2022-05-26
+- **Venue**: *arXiv Preprint*
+- **Authors**: Nyle Siddiqui, Rushit Dave, Naeem Seliya, Mounika Vanamala
+- **DOI / Link**: [https://doi.org/10.3390/make4020023](https://doi.org/10.3390/make4020023)
+- **Abstract / Summary**: Static authentication methods, like passwords, grow increasingly weak with advancements in technology and attack strategies. Continuous authentication has been proposed as a solution, in which users who have gained access to an account are still monitored in order to continuously verify that the user is not an imposter who had access to the user credentia...
+
+#### 8. Continuous Authentication Using Mouse Movements, Machine Learning, and Minecraft
+- **Source(s)**: arXiv
+- **Publication Date / Year**: 2021-10-15
+- **Venue**: *arXiv Preprint*
+- **Authors**: Nyle Siddiqui, Rushit Dave, Naeem Seliya
+- **Link**: [http://arxiv.org/abs/2110.11080v1](http://arxiv.org/abs/2110.11080v1)
+- **Abstract / Summary**: Mouse dynamics has grown in popularity as a novel irreproducible behavioral biometric. Datasets which contain general unrestricted mouse movements from users are sparse in the current literature. The Balabit mouse dynamics dataset produced in 2016 was made for a data science competition and despite some of its shortcomings, is considered to be the first p...
+
+#### 9. Adversarial Attacks on Remote User Authentication Using Behavioural Mouse Dynamics
+- **Source(s)**: arXiv
+- **Publication Date / Year**: 2019-05-28
+- **Venue**: *arXiv Preprint*
+- **Authors**: Yi Xiang Marcus Tan, Alfonso Iacovazzi, Ivan Homoliak, Yuval Elovici et al.
+- **DOI / Link**: [https://doi.org/10.1109/IJCNN.2019.8852414](https://doi.org/10.1109/IJCNN.2019.8852414)
+- **Abstract / Summary**: Mouse dynamics is a potential means of authenticating users. Typically, the authentication process is based on classical machine learning techniques, but recently, deep learning techniques have been introduced for this purpose. Although prior research has demonstrated how machine learning and deep learning algorithms can be bypassed by carefully crafted a...
+
+#### 10. Are Web Agents Still Detectable? Stress-Testing Bot Defenses with Coordinated Evasion
+- **Source(s)**: OpenAlex
+- **Publication Date / Year**: 2026-11-24
+- **Venue**: *arXiv*
+- **Authors**: Parsa Nilforushan, Gemmin Sugiura, Kourosh Hashemi, Peiman Zhiani et al.
+- **DOI / Link**: [https://doi.org/10.48550/arxiv.2611.31962](https://doi.org/10.48550/arxiv.2611.31962)
+- **Abstract / Summary**: AI web agents can autonomously navigate websites and complete various tasks. As their capabilities and adoption expand, evaluating bot defenses requires adversarial stress tests. Although prior work demonstrates that existing agents can remain detectable, it remains unclear how effective bot defenses are against adversaries that coordinate evasion across ...
+
+#### 11. Systematic Literature Review Protocol: Risk-Adaptive Continuous Authentication for Desktop Session Takeover Detection Using Behavioral Biometrics
+- **Source(s)**: OpenAlex
+- **Publication Date / Year**: 2026-11-22
+- **Venue**: *Open Science Framework*
+- **Authors**: Rimsha Noor
+- **DOI / Link**: [https://doi.org/10.17605/osf.io/c5xbz](https://doi.org/10.17605/osf.io/c5xbz)
+- **Abstract / Summary**: This project is a pre-registered systematic literature review of behavioral-biometric continuous authentication for detecting session takeover on desktop and laptop computers. Login-based authentication verifies identity only at the start of a session, so an unlocked desktop operated by another person may go unnoticed. Continuous authentication addresses ...
+
+#### 12. Privacy-preserving biometric continuous authentication: a comprehensive review
+- **Source(s)**: OpenAlex
+- **Publication Date / Year**: 2026-11-20
+- **Venue**: *Journal on Information Security*
+- **Authors**: Laxmi Divya Chhibbar, Ashutosh Bhatia, Song Wang
+- **DOI / Link**: [https://doi.org/10.1186/s13635-026-00243-9](https://doi.org/10.1186/s13635-026-00243-9)
+- **Abstract / Summary**: Continuous authentication (CA) can play a vital role in safeguarding critical systems through continuously verifying user identity. CA has attracted considerable research interest in recent years. Many biometric traits are suitable for CA because they are robust and can be readily collected. However, the use of biometrics raises some privacy concerns beca...
+
+#### 13. Экспериментальная оценка использования расширенного пространства признаков для детектирования автоматизированных средств подмены пользователя
+- **Source(s)**: OpenAlex
+- **Publication Date / Year**: 2026-11-16
+- **Venue**: *Systems Engineering and Information Technologies*
+- **Authors**: Н. С. Афанасьева
+- **DOI / Link**: [https://doi.org/10.54708/siit-2026-no5-p113](https://doi.org/10.54708/siit-2026-no5-p113)
+- **Abstract / Summary**: An approach to forming an extended feature space for detecting automated user substitution tools (bots) in an information environment based on computer mouse movement was previously proposed by the author. The basic set of 56 parameters used in known works on mouse behavioral biometrics was supplemented with 166 new features, and the resulting combined sp...
+
+#### 14. Online Calibration of Account-Specific Risk Sensitivity from Local Behavioural Distances in Streaming Banking Transactions
+- **Source(s)**: OpenAlex
+- **Publication Date / Year**: 2026-11-10
+- **Venue**: *Research Square*
+- **Authors**: Musa Olowo Alabi, Morufat Damola Gbolagade
+- **DOI / Link**: [https://doi.org/10.21203/rs.3.rs-11664687/v1](https://doi.org/10.21203/rs.3.rs-11664687/v1)
+- **Abstract / Summary**: Risk evaluation in digital banking can be affected by differences in the behavioural regularity of individual accounts. A single sensitivity parameter may respond differently to local behavioural distances across accounts. This prompted us to examine an online calibration procedure in which an account-specific risk sensitivity parameter is estimated from ...
+
+#### 15. Attacking Slide Puzzle CAPTCHAs Based on Time and Space Generative Adversarial Networks
+- **Source(s)**: OpenAlex
+- **Publication Date / Year**: 2026-11-08
+- **Venue**: *arXiv*
+- **Authors**: Rui Guo, Xuelian Xie, Botao Xu, Kesheng Liu et al.
+- **DOI / Link**: [https://doi.org/10.48550/arxiv.2611.11355](https://doi.org/10.48550/arxiv.2611.11355)
+- **Abstract / Summary**: CAPTCHAs can protect websites from malicious attacks. As a typical representative of behavior CAPTCHAs, slide puzzle CAPTCHAs have become increasingly popular in recent years due to their user-friendliness and high security. Previous attack methods on slide puzzle CAPTCHA mainly face challenges in the following four aspects. (1) The defense mechanisms of ...
+
+#### 16. Behavior-based mechanisms for spoofing detection in software systems: A systematic literature review
+- **Source(s)**: OpenAlex
+- **Publication Date / Year**: 2026-11-05
+- **Venue**: *Array*
+- **Authors**: Rolando Reyes-Espinoza, Benjamin Rivera-Rojas, Juan Carlos Pérez-Arriaga, Xavier Limón et al.
+- **DOI / Link**: [https://doi.org/10.1016/j.array.2026.101424](https://doi.org/10.1016/j.array.2026.101424)
+- **Abstract / Summary**: In today’s digital landscape, spoofing attacks pose a significant threat to software systems, particularly those that rely on traditional authentication mechanisms. To address these challenges, behavioral biometrics has emerged as a promising approach by leveraging unique patterns derived from user interactions with systems, such as keystroke and mouse dy...
+
+#### 17. LABBA: LLM-Assisted Behavioral Biometric Authentication
+- **Source(s)**: OpenAlex
+- **Publication Date / Year**: 2026-11-05
+- **Venue**: *arXiv*
+- **Authors**: Howard Halim, Eyasu Getahun Chekole, Jianying Zhou
+- **DOI / Link**: [https://doi.org/10.48550/arxiv.2611.08343](https://doi.org/10.48550/arxiv.2611.08343)
+- **Abstract / Summary**: Behavioral biometrics have emerged as a promising complement to traditional physiological biometrics by leveraging dynamic human characteristics. These modalities offer advantages including continuous authentication, inherent liveness detection, and greater resistance to credential theft and other spoofing attacks. However, existing systems remain limited...
+
+#### 18. Acute Stress Detection through Typing Behaviors, Smartphone Sensors and Machine Learning Techniques
+- **Source(s)**: OpenAlex
+- **Publication Date / Year**: 2026-11-03
+- **Venue**: *Indian Journal of Science and Technology*
+- **Authors**: Purba Banerjee, Soumen Roy, Sandip Dutta, Utpal Roy
+- **DOI / Link**: [https://doi.org/10.17485/ijst/v19i38.1223](https://doi.org/10.17485/ijst/v19i38.1223)
+- **Abstract / Summary**: Objectives: To examine whether acute stress can be recognised from smartphone typing behaviour and device motion without wearable sensors, and to identify the classifier family best suited to such data. Method: A browser-based application recorded keystroke events together with accelerometer and gyroscope readings (2 Hz) while 288 participants typed simpl...
+
+#### 19. Client-side brute force attack detection leveraging large language models
+- **Source(s)**: OpenAlex
+- **Publication Date / Year**: 2026-11-15
+- **Venue**: *Future Technology*
+- **Authors**: Israa Ahmed Abbas, Taha Mohammed Hasan, Ruaa Azzah Suhail
+- **DOI / Link**: [https://doi.org/10.55670/fpll.futech.5.4.5](https://doi.org/10.55670/fpll.futech.5.4.5)
+- **Abstract / Summary**: For email authentication systems, the last mile of authentication poses a critical security challenge, as attackers leverage known, real logins to bypass established server-side protections against brute-force attacks and credential stuffing. Traditional methods like rate limiting and threshold anomaly detection are ineffective against distributed, stealt...
+
+#### 20. Is the True Self Always Positive? Evidence from Explicit Evaluation Dynamics and Implicit Evaluative Priming
+- **Source(s)**: OpenAlex
+- **Publication Date / Year**: 2026-11-08
+- **Venue**: *Open Science Framework*
+- **Authors**: Jiwen Li, Nan Wang
+- **DOI / Link**: [https://doi.org/10.17605/osf.io/83am4](https://doi.org/10.17605/osf.io/83am4)
+- **Abstract / Summary**: The present project examines the evaluative structure of the true self: whether it is exclusively positive or includes both positive and negative components. The true self refers to the aspects of a person that they regard as deep, essential, and central to who they really are. Although previous research suggests that people generally perceive the true se...
+
+#### 21. Teachers' prioritisation of quiet and disruptive student disengagement in a mouse tracking study
+- **Source(s)**: OpenAlex
+- **Publication Date / Year**: 2026-11-03
+- **Venue**: *Journal of Education and Educational Policy Studies*
+- **Authors**: Beiyi Cai
+- **DOI / Link**: [https://doi.org/10.54254/3049-7248/2026.38658](https://doi.org/10.54254/3049-7248/2026.38658)
+- **Abstract / Summary**: Teachers must decide which students need support when several classroom demands compete for a response. This study examined support prioritisation when quiet and disruptive disengagement were explicitly presented. Forty practising teachers completed an online two-alternative forced-choice mouse-tracking task with 32 formal trials across quiet and noisy cl...
+
+#### 22. Spontaneous brain-wide rotational dynamics constrain cue-evoked behavior
+- **Source(s)**: OpenAlex
+- **Publication Date / Year**: 2026-10-21
+- **Venue**: *bioRxiv (Cold Spring Harbor Laboratory)*
+- **Authors**: Sihan Chen, Yunlong Xu, Doruk Efe Gökmen, Michel Fruchart et al.
+- **DOI / Link**: [https://doi.org/10.64898/2026.10.17.759884](https://doi.org/10.64898/2026.10.17.759884)
+- **Abstract / Summary**: Uncovering low-dimensional representations of brain-wide neural dynamics and their relationship to behavior remains a central challenge. Here, we show that spontaneous brain-wide rotational dynamics constrain cue-evoked behavior and learning. To systematically establish these findings, we developed a dimensionality-reduction technique called Rotational Co...
+
+#### 23. Open Dataset of Developmental Timelines for Corresponding Milestones in Mice, Rats, and Humans
+- **Source(s)**: OpenAlex
+- **Publication Date / Year**: 2026-10-15
+- **Venue**: *bioRxiv (Cold Spring Harbor Laboratory)*
+- **Authors**: Eugenia Amici, Rafael Grimson, Pablo Moriña Vázquez
+- **DOI / Link**: [https://doi.org/10.64898/2026.10.09.757751](https://doi.org/10.64898/2026.10.09.757751)
+- **Abstract / Summary**: Translating developmental time across species is essential for the appropriate design and interpretation of preclinical neurodevelopmental research, yet no open, unified resource currently integrates high-quality developmental milestone data for mouse, rat, and human. Here we present a curated, open-access dataset of general and neurodevelopmental milesto...
+
+#### 24. Mice navigate complex landscapes by learning a sparse vocabulary of paths
+- **Source(s)**: OpenAlex
+- **Publication Date / Year**: 2026-10-11
+- **Venue**: *bioRxiv (Cold Spring Harbor Laboratory)*
+- **Authors**: Tzuhsuan Ma, Alison E. Comrie, Vojko Pjanovic, Pierre Karashchuk et al.
+- **DOI / Link**: [https://doi.org/10.64898/2026.10.10.757726](https://doi.org/10.64898/2026.10.10.757726)
+- **Abstract / Summary**: Effective navigation is critical for survival, but how animals contend with the scale, complexity, and self-similarity of natural landscapes is unknown. Here, we investigate spontaneous exploratory mouse behavior, both outdoors and in dark self-similar landscapes made from tens to hundreds of tiles of varying heights. Within 2 hours of exploration, mice d...
+
+#### 25. MIMAS: An open-source microlens-array miniature microscope for accessible large-field cortical imaging in freely behaving mice
+- **Source(s)**: OpenAlex
+- **Publication Date / Year**: 2026-10-07
+- **Venue**: *Science Advances*
+- **Authors**: Mian Xie, Jing Ma, Baoyi Zhang, Jian Lu et al.
+- **DOI / Link**: [https://doi.org/10.1126/sciadv.aei8743](https://doi.org/10.1126/sciadv.aei8743)
+- **Abstract / Summary**: Large-scale cortical dynamics during natural behavior are difficult to measure because head-mounted imaging systems must balance field of view, spatial resolution, weight, and optical complexity. Existing wide-field miniature microscopes often rely on compound or custom-corrected optical assemblies, which increase device complexity and limit accessibility...
+
+#### 26. Unfolding Dynamics of Distractor Suppression Through Reaching Movement Trajectories
+- **Source(s)**: OpenAlex
+- **Publication Date / Year**: 2026-09-22
+- **Venue**: *Open Scholarship Institutional Repository (Washington University in St. Louis)*
+- **Authors**: Shinhae Ahn
+- **DOI / Link**: [https://doi.org/10.7936/51ee-pm15](https://doi.org/10.7936/51ee-pm15)
+- **Abstract / Summary**: Efficient visual search requires prioritizing relevant information while suppressing salient but irrelevant distractors that compete for attention. Previous studies have shown that attentional suppression of salient distractors can be modulated by perceptual grouping (Ma & Abrams, 2023) and distractor salience (Stilwell et al., 2023; 2024). However, prior...
+
+#### 27. Mouse-Tracking
+- **Source(s)**: Semantic Scholar
+- **Publication Date / Year**: 2018-10-12
+- **Venue**: *A Handbook of Process Tracing Methods*
+- **Authors**: D. Wulff, J. Haslbeck, P. Kieslich, Felix Henninger et al.
+- **DOI / Link**: [https://doi.org/10.4324/9781315160559-10](https://doi.org/10.4324/9781315160559-10)
+- **Abstract / Summary**: Mouse- and hand-tracking has become a popular method for studying the cognitive processes involved in a variety of domains, including language processing, memory functions, social cognition, and preferential and moral decision making, to name just a few. The popularity of mouse- and hand-tracking derives from its promise to provide a window into the evolu...
+
+#### 28. User Authentication from Mouse Movement Data Using Multiple Classifiers
+- **Source(s)**: Semantic Scholar
+- **Publication Date / Year**: 2017-02-24
+- **Venue**: *International Conference on Machine Learning and Computing*
+- **Authors**: Masud Karim, Hasnain Heickal, Mohammed Hasanuzzaman
+- **DOI / Link**: [https://doi.org/10.1145/3055635.3056620](https://doi.org/10.1145/3055635.3056620)
+
+#### 29. Nuclei sense complex tissue shape and direct intestinal stem cell fate
+- **Source(s)**: Semantic Scholar
+- **Publication Date / Year**: 2025-10-24
+- **Venue**: *bioRxiv*
+- **Authors**: Kaustav Bera, Delaney L. McNally, Bruce E. Kirkpatrick, Nolan R. Petrich et al.
+- **DOI / Link**: [https://doi.org/10.1101/2025.10.23.684219](https://doi.org/10.1101/2025.10.23.684219)
+- **Abstract / Summary**: Tissue architecture and function are influenced by mechanical cues. Yet, how cell nuclei sense forces within 3D tissues and dictate differentiation remains unknown as prior studies focused on isolated mesenchymal cells, which fail to fully predict tissue-level mechanical properties. We fill this knowledge gap utilizing live reporters and material-based or...
+
+#### 30. Establishment of new transurethral catheterization methods for male mice
+- **Source(s)**: Semantic Scholar
+- **Publication Date / Year**: 2024-02-05
+- **Venue**: *Biology Methods and Protocols*
+- **Authors**: Xi Duan, Zhibin Chen, Zhean Zhan, Langhui Li et al.
+- **DOI / Link**: [https://doi.org/10.1093/biomethods/bpae005](https://doi.org/10.1093/biomethods/bpae005)
+- **Abstract / Summary**: Abstract Transurethral catheterization in mice is multifaceted, serving essential functions such as perfusion and drug delivery, and is critical in the development of various urological animal disease models. The complex anatomy of the male mouse urethra presents significant challenges in transurethral catheterization, leading to a predominance of researc...
+
+#### 31. Initiation of hyperactivated flagellar bending in mouse sperm within the female reproductive tract.
+- **Source(s)**: Semantic Scholar
+- **Publication Date / Year**: 1987-06-01
+- **Venue**: *Biology of Reproduction*
+- **Authors**: S. Suarez, R. Osman
+- **DOI / Link**: [https://doi.org/10.1095/BIOLREPROD36.5.1191](https://doi.org/10.1095/BIOLREPROD36.5.1191)
+
+#### 32. Cursor Trajectory Analysis
+- **Source(s)**: Semantic Scholar
+- **Publication Date / Year**: 2000-08-31
+- **Venue**: *Haptic Human-Computer Interaction*
+- **Authors**: H. K. Oirschot, A. J. Houtsma
+- **DOI / Link**: [https://doi.org/10.1007/3-540-44589-7_14](https://doi.org/10.1007/3-540-44589-7_14)
+
+#### 33. Tracking Second Thoughts: Continuous and Discrete Revision Processes during Visual Lexical Decision
+- **Source(s)**: Semantic Scholar
+- **Publication Date / Year**: 2015-02-20
+- **Venue**: *PLoS ONE*
+- **Authors**: L. Barca, G. Pezzulo
+- **DOI / Link**: [https://doi.org/10.1371/journal.pone.0116193](https://doi.org/10.1371/journal.pone.0116193)
+- **Abstract / Summary**: We studied the dynamics of lexical decisions by asking participants to categorize lexical and nonlexical stimuli and recording their mouse movements toward response buttons during the choice. In a previous report we revealed greater trajectory curvature and attraction to competitors for Low Frequency words and Pseudowords. This analysis did not clarify wh...
+
+#### 34. Memory in motion: Movement dynamics reveal memory strength
+- **Source(s)**: Semantic Scholar
+- **Publication Date / Year**: 2012-06-19
+- **Venue**: *Psychonomic Bulletin & Review*
+- **Authors**: M. Papesh, S. Goldinger
+- **DOI / Link**: [https://doi.org/10.3758/s13423-012-0281-3](https://doi.org/10.3758/s13423-012-0281-3)
+- **Abstract / Summary**: Recognition memory is typically examined as a discrete end-state, describable by static variables, such as accuracy, response time, and confidence. In the present study, we combined real-time mouse-tracking with subsequent, overt confidence estimates to examine the dynamic nature of memory decisions. By examining participants’ streaming x-, y- mouse coord...
+
+#### 35. Reaching Into Response Selection: Stimulus and Response Similarity Influence Central Operations
+- **Source(s)**: Semantic Scholar
+- **Publication Date / Year**: 2017-01-12
+- **Venue**: *Journal of Experimental Psychology: Human Perception and Performance*
+- **Authors**: Timothy Wifall, A. Buss, Thomas A. Farmer, J. Spencer et al.
+- **DOI / Link**: [https://doi.org/10.1037/xhp0000301](https://doi.org/10.1037/xhp0000301)
+
+#### 36. Walking dynamics of intertemporal choice
+- **Source(s)**: Semantic Scholar
+- **Publication Date / Year**: N/A
+- **Venue**: *Annual Meeting of the Cognitive Science Society*
+- **Authors**: Arkady Zgonnikov, I. Rañó, D. O'Hora, KongFatt Wong-Lin
+- **Link**: [https://www.semanticscholar.org/paper/ffe097eee1229a17a1cfe08a81a8b9dede8e8d9e](https://www.semanticscholar.org/paper/ffe097eee1229a17a1cfe08a81a8b9dede8e8d9e)
+
+---
 ## [2026-11-23 06:46:16] — Literature Check Run
 
 **Search Queries:**
